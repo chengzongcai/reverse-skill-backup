@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="reverse-skill.png" alt="reverse-skill" width="140" />
 </p>
@@ -111,7 +113,7 @@ Then refresh the tool index per platform:
 | Linux / macOS | `bash skills/scripts/refresh-tool-index.sh` |
 | Kali Linux | `bash kali/scripts/refresh-tool-index.sh` |
 
-Check [skills/tool-index.md](skills/tool-index.md) to see detected tools.
+Check the generated [skills/tool-index.md](skills/tool-index.md) to see detected tools.
 
 Platform-specific docs:
 - **Kali Linux** → [kali/README-kali.md](kali/README-kali.md)
